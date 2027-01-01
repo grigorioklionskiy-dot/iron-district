@@ -7,7 +7,7 @@
  "notes": "Полигон: мишени, стена отдачи и гранаты с подсказками. Звук в наушниках: слышно, кто сзади. Боты кидают дымы и заходят вместе. После матча твои цифры, есть страница «Матчи». Открылся маркет скинов. Игра обновляется сама",
  "made": "2027-01-01",
  "cdn": [
-  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@v5.16.0/"
+  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@3dfa371649eac940eb9f97f0d8126ac42096f488/"
  ],
  "parts": [
   {
