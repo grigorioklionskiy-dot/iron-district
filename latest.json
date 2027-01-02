@@ -1,34 +1,34 @@
 {
- "build": 680,
- "ver": "5.18.0",
- "file": "Iron-District-5.18.0.idpatch",
- "size": 48654366,
+ "build": 690,
+ "ver": "5.19.0",
+ "file": "Iron-District-5.19.0.idpatch",
+ "size": 48660777,
  "need": "3.2.0",
- "notes": "Звук стал настоящим: выстрелы, перезарядка, шаги, взрывы и погода записаны вживую. Гильзы падают на пол, пули свистят мимо уха, далёкий выстрел слышно чуть позже вспышки.",
+ "notes": "Попадания считаются заново: куда прицелился на экране, туда и попал. Голова и ноги засчитываются точно, пули больше не вязнут в воздухе у ящиков и не проходят сквозь видимые стены. По сети враг падает сразу. После смерти и в конце раунда видно, кто кому сколько нанёс.",
  "made": "2027-01-02",
  "cdn": [
-  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@ea3a5e639eca6d7db9015302ab4adcbdbb5b0efa/"
+  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@0a5f358cb87bc6a1da92d9426ebe07e2411f0b43/"
  ],
  "parts": [
   {
-   "f": "Iron-District-5.18.0.p1",
+   "f": "Iron-District-5.19.0.p1",
    "n": 16000000,
-   "s": "46c043c6a92b54882dbe75604b3f64a1cbfca5dd1aac4acbfc78d0eb13749757"
+   "s": "921c27d32430c6275bded2760e4fa32669670772851a667503264926a87b98ce"
   },
   {
-   "f": "Iron-District-5.18.0.p2",
+   "f": "Iron-District-5.19.0.p2",
    "n": 16000000,
-   "s": "5ba37200fcee37c2398342cd1911c3c03587327556d69242adbbdef107120be6"
+   "s": "e0d9dd68a0d0a4ef48d10b167e42d65813abd6a8532f30a170815d600be106d2"
   },
   {
-   "f": "Iron-District-5.18.0.p3",
+   "f": "Iron-District-5.19.0.p3",
    "n": 16000000,
-   "s": "e11b07c09931694b22afb01d82cf23f59f03819267621da6d95c2bca05ce13c2"
+   "s": "bc81cf6802fa3986f77b02a11aefc78080f5bc6396267629a9fd857db56ce02e"
   },
   {
-   "f": "Iron-District-5.18.0.p4",
-   "n": 654366,
-   "s": "6c27c5d44b3ca197ecca4f757e8d57574397398e5f2471f4a3da4ecd1b380ec3"
+   "f": "Iron-District-5.19.0.p4",
+   "n": 660777,
+   "s": "b69e68126a4205fc69b48c5d5cf9801b33bcba102e2ace1f8d4bf2aa98f7c288"
   }
  ]
 }
