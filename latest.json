@@ -1,34 +1,34 @@
 {
- "build": 690,
- "ver": "5.19.0",
- "file": "Iron-District-5.19.0.idpatch",
- "size": 48660777,
+ "build": 700,
+ "ver": "5.20.0",
+ "file": "Iron-District-5.20.0.idpatch",
+ "size": 48663006,
  "need": "3.2.0",
- "notes": "Попадания считаются заново: куда прицелился на экране, туда и попал. Голова и ноги засчитываются точно, пули больше не вязнут в воздухе у ящиков и не проходят сквозь видимые стены. По сети враг падает сразу. После смерти и в конце раунда видно, кто кому сколько нанёс.",
+ "notes": "Небольшое обновление: мелкие доработки.",
  "made": "2027-01-02",
  "cdn": [
-  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@0a5f358cb87bc6a1da92d9426ebe07e2411f0b43/"
+  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@fa0b1856a94659613437bb29f2ad109c1a18730b/"
  ],
  "parts": [
   {
-   "f": "Iron-District-5.19.0.p1",
+   "f": "Iron-District-5.20.0.p1",
    "n": 16000000,
-   "s": "921c27d32430c6275bded2760e4fa32669670772851a667503264926a87b98ce"
+   "s": "945903c68fee4768227f52cac8a05122b3fd862f7a2bf0dfa3c1759822d5957d"
   },
   {
-   "f": "Iron-District-5.19.0.p2",
+   "f": "Iron-District-5.20.0.p2",
    "n": 16000000,
-   "s": "e0d9dd68a0d0a4ef48d10b167e42d65813abd6a8532f30a170815d600be106d2"
+   "s": "e6fec0f81305d8c7bb2ae36caed60bf23090bed95af32130f6ffda402c34bbb0"
   },
   {
-   "f": "Iron-District-5.19.0.p3",
+   "f": "Iron-District-5.20.0.p3",
    "n": 16000000,
-   "s": "bc81cf6802fa3986f77b02a11aefc78080f5bc6396267629a9fd857db56ce02e"
+   "s": "ff60b1d76e6f56d688ab6d959dc529c67aa0bd24e3c4755ec727aa2fd80aa6be"
   },
   {
-   "f": "Iron-District-5.19.0.p4",
-   "n": 660777,
-   "s": "b69e68126a4205fc69b48c5d5cf9801b33bcba102e2ace1f8d4bf2aa98f7c288"
+   "f": "Iron-District-5.20.0.p4",
+   "n": 663006,
+   "s": "0b574e3ac4a71a51057e75f654a759d60f78fa5a2f7f6e7a3ff2a9d5cc202e0e"
   }
  ]
 }
