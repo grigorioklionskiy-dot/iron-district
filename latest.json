@@ -1,34 +1,34 @@
 {
- "build": 670,
- "ver": "5.17.0",
- "file": "Iron-District-5.17.0.idpatch",
- "size": 49855775,
+ "build": 680,
+ "ver": "5.18.0",
+ "file": "Iron-District-5.18.0.idpatch",
+ "size": 48654366,
  "need": "3.2.0",
- "notes": "Сезон «Зима 2027» с заданиями каждый день и наградами, пули пробивают ящики насквозь, обучение для новичков, чужие шаги слышно звонче",
- "made": "2027-01-01",
+ "notes": "Звук стал настоящим: выстрелы, перезарядка, шаги, взрывы и погода записаны вживую. Гильзы падают на пол, пули свистят мимо уха, далёкий выстрел слышно чуть позже вспышки.",
+ "made": "2027-01-02",
  "cdn": [
-  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@eca77065c3bdf613df8dfa65021e33148bbfe4c9/"
+  "https://cdn.jsdelivr.net/gh/grigorioklionskiy-dot/iron-district@ea3a5e639eca6d7db9015302ab4adcbdbb5b0efa/"
  ],
  "parts": [
   {
-   "f": "Iron-District-5.17.0.p1",
+   "f": "Iron-District-5.18.0.p1",
    "n": 16000000,
-   "s": "a5d6cd404a7417f251e7add7febb9fc484dbd6ff672b1af41700da80f40bfbf6"
+   "s": "46c043c6a92b54882dbe75604b3f64a1cbfca5dd1aac4acbfc78d0eb13749757"
   },
   {
-   "f": "Iron-District-5.17.0.p2",
+   "f": "Iron-District-5.18.0.p2",
    "n": 16000000,
-   "s": "0565d5c1943c12c3b5727ee7447e4f8ffd1a77f8558ad9670ef5e6f09c2c37e7"
+   "s": "5ba37200fcee37c2398342cd1911c3c03587327556d69242adbbdef107120be6"
   },
   {
-   "f": "Iron-District-5.17.0.p3",
+   "f": "Iron-District-5.18.0.p3",
    "n": 16000000,
-   "s": "600c11b88c5b66d28faa16b559eee4be0f1bb777b87d9addf663b5360ca16f87"
+   "s": "e11b07c09931694b22afb01d82cf23f59f03819267621da6d95c2bca05ce13c2"
   },
   {
-   "f": "Iron-District-5.17.0.p4",
-   "n": 1855775,
-   "s": "e21f5dfe4d9d3024ff0867b9d84084ede6dc0598e747711c9cd407c7cd98bbc9"
+   "f": "Iron-District-5.18.0.p4",
+   "n": 654366,
+   "s": "6c27c5d44b3ca197ecca4f757e8d57574397398e5f2471f4a3da4ecd1b380ec3"
   }
  ]
 }
